@@ -1,0 +1,14 @@
+# Dependencias de JARVIS para Windows
+# Instalar con: py -m pip install -r requirements.txt
+
+groq
+spotipy
+pystray
+Pillow
+
+# Funciones de voz (entrada y salida)
+pyttsx3
+SpeechRecognition
+PyAudio
+edge-tts
+pygame
